@@ -1,3 +1,14 @@
+## 8.6.1 - 2026-12-11
+* chore: reorder require statements in VitableConnect.rb
+* Reorganize the order of `require_relative` directives in the main
+* library entry point. The `employer_id` type is moved from before
+* `limit`/`page`/`search` to after `include_cancelled`, aligning it
+* with the logical grouping of query-parameter types.
+* Key changes:
+* Moved `require_relative "VitableConnect/types/employer_id"` to after `include_cancelled` and before `benefit_plan_year_id`
+* No public API surface, behavior, or type definitions were altered
+* 🌿 Generated with Fern
+
 ## 8.6.0 - 2026-11-25
 ### Added
 * **`MemberEnrollment#requires_qle_for_termination`** — new required boolean field indicating whether a qualifying life event is needed to terminate the enrollment.
